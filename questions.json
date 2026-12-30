@@ -1619,6 +1619,1086 @@
       "cevap": 525600,
       "kisa_not": "365 x 24 x 60.",
       "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 181,
+      "kategori": "İkonik yapılar",
+      "soru": "Londra'daki Buckingham Sarayı'nda kaç adet banyo vardır?",
+      "birim": "adet",
+      "cevap": 78,
+      "kisa_not": "Sarayda toplam 775 oda bulunur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 182,
+      "kategori": "İkonik yapılar",
+      "soru": "İstanbul'daki Yerebatan Sarnıcı'nda kaç adet sütun vardır?",
+      "birim": "adet",
+      "cevap": 336,
+      "kisa_not": "12 sıra hâlinde 28'er sütun dizilidir; ikisinin altında Medusa başı bulunur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 183,
+      "kategori": "İkonik yapılar",
+      "soru": "Topkapı Sarayı'ndaki Kaşıkçı Elması kaç karattır?",
+      "birim": "karat",
+      "cevap": 86,
+      "kisa_not": "Çevresinde 49 pırlanta vardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 184,
+      "kategori": "İkonik yapılar",
+      "soru": "Avrasya Tüneli'nin en derin noktası deniz seviyesinin yaklaşık kaç metre altındadır?",
+      "birim": "metre",
+      "cevap": 106,
+      "kisa_not": "Otomobiller Boğaz'ı bu tünelden geçer.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 185,
+      "kategori": "İkonik yapılar",
+      "soru": "Versay Sarayı'nın Aynalı Galeri'sinde kaç adet ayna vardır?",
+      "birim": "adet",
+      "cevap": 357,
+      "kisa_not": "17 kemere yerleştirilmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 186,
+      "kategori": "İkonik yapılar",
+      "soru": "Sidney Opera Binası'nın çatısını kaç adet seramik karo kaplar?",
+      "birim": "adet",
+      "cevap": 1056006,
+      "kisa_not": "Beyaz ve krem karolar İsveç'te üretilmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 187,
+      "kategori": "İkonik yapılar",
+      "soru": "Golden Gate Köprüsü'nün iki ana kablosunda toplam kaç kilometre çelik tel vardır?",
+      "birim": "km",
+      "cevap": 129000,
+      "kisa_not": "Dünya'nın çevresini üç kereden fazla dolaşır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 188,
+      "kategori": "İkonik yapılar",
+      "soru": "Mısır'daki Büyük Gize Sfenksi'nin uzunluğu kaç metredir?",
+      "birim": "metre",
+      "cevap": 73,
+      "kisa_not": "Yüksekliği yaklaşık 20 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 189,
+      "kategori": "İkonik yapılar",
+      "soru": "Moskova'da Kremlin'deki dev Çar Çanı yaklaşık kaç tondur?",
+      "birim": "ton",
+      "cevap": 202,
+      "kisa_not": "Çan çatladığı için hiç çalınmamıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 190,
+      "kategori": "İkonik yapılar",
+      "soru": "Taipei 101 gökdeleninde sallanmayı azaltan dev çelik küre kaç tondur?",
+      "birim": "ton",
+      "cevap": 660,
+      "kisa_not": "Çapı yaklaşık 5,5 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 191,
+      "kategori": "İkonik yapılar",
+      "soru": "Londra'daki Tower Bridge'in açılan kanatları en fazla kaç derece kalkabilir?",
+      "birim": "derece",
+      "cevap": 86,
+      "kisa_not": "Kanatlar yaklaşık bir dakikada açılabilir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 192,
+      "kategori": "İkonik yapılar",
+      "soru": "ABD Savunma Bakanlığı binası Pentagon'daki koridorların toplam uzunluğu yaklaşık kaç kilometredir?",
+      "birim": "km",
+      "cevap": 28.2,
+      "kisa_not": "17,5 mile karşılık gelir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 193,
+      "kategori": "İkonik yapılar",
+      "soru": "Göbeklitepe'deki en büyük T biçimli dikilitaşların yüksekliği yaklaşık kaç metredir?",
+      "birim": "metre",
+      "cevap": 5.5,
+      "kisa_not": "Tek parça kireçtaşından oyulmuşlardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 194,
+      "kategori": "İkonik yapılar",
+      "soru": "Los Angeles'taki Hollywood yazısının her bir harfi yaklaşık kaç metre yüksekliğindedir?",
+      "birim": "metre",
+      "cevap": 13.7,
+      "kisa_not": "45 feet'e karşılık gelir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 195,
+      "kategori": "İkonik yapılar",
+      "soru": "Eyfel Kulesi'nin yerden tepesine kadar kaç adet merdiven basamağı vardır?",
+      "birim": "adet",
+      "cevap": 1665,
+      "kisa_not": "Doğu ayağındaki merdivenden sayılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 196,
+      "kategori": "İkonik yapılar",
+      "soru": "Eyfel Kulesi baştan aşağı bir kez boyanırken yaklaşık kaç ton boya kullanılır?",
+      "birim": "ton",
+      "cevap": 60,
+      "kisa_not": "Kule ortalama 7 yılda bir boyanır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 197,
+      "kategori": "İkonik yapılar",
+      "soru": "Özgürlük Heykeli'nin işaret parmağı kaç santimetre uzunluğundadır?",
+      "birim": "cm",
+      "cevap": 244,
+      "kisa_not": "8 feet'e karşılık gelir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 198,
+      "kategori": "İkonik yapılar",
+      "soru": "Londra'daki Big Ben saatinin yelkovanı kaç metre uzunluğundadır?",
+      "birim": "metre",
+      "cevap": 4.2,
+      "kisa_not": "Bakırdan yapılmıştır; karşı ağırlığıyla 100 kg gelir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 199,
+      "kategori": "İkonik yapılar",
+      "soru": "Londra'daki Big Ben çanı kaç tondur?",
+      "birim": "ton",
+      "cevap": 13.7,
+      "kisa_not": "Yüksekliği 2,2 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 200,
+      "kategori": "İkonik yapılar",
+      "soru": "New York'taki Empire State Binası'nda kaç adet pencere vardır?",
+      "birim": "adet",
+      "cevap": 6514,
+      "kisa_not": "Bina 1931'de açılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 201,
+      "kategori": "İkonik yapılar",
+      "soru": "Empire State Binası'nın 86. katına koşarak çıkılan merdiven yarışında kaç basamak tırmanılır?",
+      "birim": "basamak",
+      "cevap": 1576,
+      "kisa_not": "Yarış ilk kez 1978'de yapılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 202,
+      "kategori": "İkonik yapılar",
+      "soru": "Kapadokya'daki Derinkuyu Yeraltı Şehri yaklaşık kaç metre derinliğe iner?",
+      "birim": "metre",
+      "cevap": 85,
+      "kisa_not": "Yaklaşık 20.000 kişiyi barındırabildiği tahmin edilir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 203,
+      "kategori": "İkonik yapılar",
+      "soru": "İstanbul'daki Sultanahmet Camii'ni kaç adet İznik çinisi süsler?",
+      "birim": "adet",
+      "cevap": 21043,
+      "kisa_not": "Yabancılar bu yüzden ona Mavi Cami der.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 204,
+      "kategori": "İkonik yapılar",
+      "soru": "Pisa Kulesi'nin ağırlığı yaklaşık kaç tondur?",
+      "birim": "ton",
+      "cevap": 14500,
+      "kisa_not": "Kulede yedi çan bulunur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 205,
+      "kategori": "Doğa",
+      "soru": "Kanada'daki Royal Ontario Müzesi'nde sergilenen mavi balina kalbi kaç kilogramdır?",
+      "birim": "kg",
+      "cevap": 180,
+      "kisa_not": "Müzenin kendi verisidir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 206,
+      "kategori": "Doğa",
+      "soru": "Bir sinekkuşunun kalbi, ölçülen en hızlı hâlinde dakikada kaç kez atmıştır?",
+      "birim": "atış",
+      "cevap": 1260,
+      "kisa_not": "Ölçüm mavi gerdanlı sinekkuşunda yapılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 207,
+      "kategori": "Doğa",
+      "soru": "Kuzey kutbu sumrusu, 2010'da yayımlanan takip araştırmasına göre yılda ortalama kaç kilometre uçar?",
+      "birim": "km",
+      "cevap": 70900,
+      "kisa_not": "Kutuptan kutba göç eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 208,
+      "kategori": "Doğa",
+      "soru": "Okyanusların ortalama derinliği yaklaşık kaç metredir?",
+      "birim": "metre",
+      "cevap": 3682,
+      "kisa_not": "NOAA'nın verdiği değerdir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 209,
+      "kategori": "Doğa",
+      "soru": "Bir kedinin tek bir kulağını kaç adet kas hareket ettirir?",
+      "birim": "adet",
+      "cevap": 32,
+      "kisa_not": "İnsan kulağında yaklaşık 6 kas vardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 210,
+      "kategori": "Doğa",
+      "soru": "İstanbul Boğazı'nın en dar yeri kaç metredir?",
+      "birim": "metre",
+      "cevap": 698,
+      "kisa_not": "Anadolu Hisarı ile Rumeli Hisarı arasındadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 211,
+      "kategori": "Doğa",
+      "soru": "Gökdoğan (peregrine şahini), Guinness'e göre dalışta saatte en fazla kaç kilometre hıza ulaşabilmiştir?",
+      "birim": "km/sa",
+      "cevap": 389,
+      "kisa_not": "Deneme dalışlarında ölçülmüştür.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 212,
+      "kategori": "Doğa",
+      "soru": "Dünyanın en hacimli ağacı General Sherman sekoyasının gövdesinin yerdeki çevresi kaç metredir?",
+      "birim": "metre",
+      "cevap": 31.1,
+      "kisa_not": "Ağaç ABD'nin Kaliforniya eyaletindedir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 213,
+      "kategori": "Doğa",
+      "soru": "İnsanoğlunun açtığı en derin çukur olan Rusya'daki Kola sondaj kuyusu kaç metre derinliktedir?",
+      "birim": "metre",
+      "cevap": 12262,
+      "kisa_not": "Sovyetler Birliği döneminde kazılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 214,
+      "kategori": "Doğa",
+      "soru": "1983'te Antarktika'daki Vostok İstasyonu'nda ölçülen rekor soğuk, sıfırın altında kaç santigrat derecedir?",
+      "birim": "°C",
+      "cevap": 89.2,
+      "kisa_not": "21 Temmuz 1983'te ölçülmüştür. Cevap artı sayı olarak girilir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 215,
+      "kategori": "Doğa",
+      "soru": "Bir imparator penguen 2006'da kaydedilen dalışında kaç metre derinliğe inmiştir?",
+      "birim": "metre",
+      "cevap": 564,
+      "kisa_not": "Guinness kaydıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 216,
+      "kategori": "Doğa",
+      "soru": "Van Gölü'nün en derin yeri kaç metredir?",
+      "birim": "metre",
+      "cevap": 451,
+      "kisa_not": "Ortalama derinliği 171 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 217,
+      "kategori": "Doğa",
+      "soru": "Venüs'ün yüzeyinde ortalama sıcaklık kaç santigrat derecedir?",
+      "birim": "°C",
+      "cevap": 464,
+      "kisa_not": "NASA verisidir; kurşunu eritecek kadar sıcaktır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 218,
+      "kategori": "Doğa",
+      "soru": "2016'daki araştırmada incelenen en büyük Grönland köpekbalığının yaşı kaç yıl olarak tahmin edilmiştir?",
+      "birim": "yıl",
+      "cevap": 392,
+      "kisa_not": "Hata payı artı eksi 120 yıldır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 219,
+      "kategori": "Doğa",
+      "soru": "Bir bal arısı uçarken saniyede yaklaşık kaç kez kanat çırpar?",
+      "birim": "kez",
+      "cevap": 230,
+      "kisa_not": "Caltech araştırmasında ölçülmüştür.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 220,
+      "kategori": "Doğa",
+      "soru": "İnsan beyninde yaklaşık kaç milyar sinir hücresi (nöron) vardır?",
+      "birim": "milyar",
+      "cevap": 86,
+      "kisa_not": "Uzun süre 100 milyar sanılıyordu.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 221,
+      "kategori": "Doğa",
+      "soru": "Bir baykuş başını bir yöne en fazla kaç derece döndürebilir?",
+      "birim": "derece",
+      "cevap": 270,
+      "kisa_not": "Damar yapısı beynin kansız kalmasını önler.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 222,
+      "kategori": "Doğa",
+      "soru": "1958'de Alaska'daki Lituya Körfezi'nde oluşan dev tsunami yamaçta kaç metre yüksekliğe kadar tırmanmıştır?",
+      "birim": "metre",
+      "cevap": 524,
+      "kisa_not": "Suyun karada ulaştığı yüksekliktir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 223,
+      "kategori": "Doğa",
+      "soru": "1883'teki Krakatoa patlaması yaklaşık kaç kilometre uzaktaki Rodrigues Adası'ndan duyulmuştur?",
+      "birim": "km",
+      "cevap": 4800,
+      "kisa_not": "Adadakiler sesi uzaktan gelen top atışı sanmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 224,
+      "kategori": "Doğa",
+      "soru": "2008'de izlenen bir kutup ayısı buzsuz denizde aralıksız kaç kilometre yüzmüştür?",
+      "birim": "km",
+      "cevap": 687,
+      "kisa_not": "Yüzüşü 9 gün sürmüştür.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 225,
+      "kategori": "Doğa",
+      "soru": "1960'ta Şili'de olan 9,5 büyüklüğündeki deprem yaklaşık kaç dakika sürmüştür?",
+      "birim": "dakika",
+      "cevap": 10,
+      "kisa_not": "Kaydedilen en büyük depremdir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 226,
+      "kategori": "Doğa",
+      "soru": "Şimşek, içinden geçtiği havayı yaklaşık kaç santigrat dereceye kadar ısıtır?",
+      "birim": "°C",
+      "cevap": 27760,
+      "kisa_not": "Güneş'in yüzeyinden yaklaşık 5 kat sıcaktır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 227,
+      "kategori": "Doğa",
+      "soru": "Mars'taki dev yanardağ Olympus Mons'un genişliği yaklaşık kaç kilometredir?",
+      "birim": "km",
+      "cevap": 600,
+      "kisa_not": "Güneş Sistemi'nin en büyük yanardağıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 228,
+      "kategori": "Doğa",
+      "soru": "2022'de Alaska'dan Tazmanya'ya hiç konmadan uçan kıyı çamurçulluğu kaç kilometre yol almıştır?",
+      "birim": "km",
+      "cevap": 13560,
+      "kisa_not": "Uçuş 11 gün sürmüştür.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 229,
+      "kategori": "Spor",
+      "soru": "Fenerbahçe 1988-89 sezonunda ligde kaç gol atmıştır?",
+      "birim": "gol",
+      "cevap": 103,
+      "kisa_not": "36 maçta atılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 230,
+      "kategori": "Spor",
+      "soru": "Tanju Çolak 1987-88 sezonunda ligde kaç gol atarak Avrupa'nın gol kralı olmuştur?",
+      "birim": "gol",
+      "cevap": 39,
+      "kisa_not": "Galatasaray formasıyla Altın Ayakkabı kazanmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 231,
+      "kategori": "Spor",
+      "soru": "Bir olimpiyat altın madalyasında en az kaç gram altın bulunmak zorundadır?",
+      "birim": "gram",
+      "cevap": 6,
+      "kisa_not": "Madalyanın geri kalanı büyük ölçüde gümüştür.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 232,
+      "kategori": "Spor",
+      "soru": "1989'da Belgrad'da oynanan Nikolić - Arsović satranç maçı kaç hamle sürmüştür?",
+      "birim": "hamle",
+      "cevap": 269,
+      "kisa_not": "20 saat 15 dakika sonunda berabere bitmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 233,
+      "kategori": "Spor",
+      "soru": "1950 Dünya Kupası'nda Maracanã'daki Uruguay - Brezilya maçını resmî sayıya göre kaç biletli seyirci izlemiştir?",
+      "birim": "kişi",
+      "cevap": 173850,
+      "kisa_not": "Uruguay 2-1 kazanmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 234,
+      "kategori": "Spor",
+      "soru": "Formula 1 yarışlarına ev sahipliği yapan İstanbul Park pistinin bir turu kaç metredir?",
+      "birim": "metre",
+      "cevap": 5338,
+      "kisa_not": "Pistin tasarımcısı Hermann Tilke'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 235,
+      "kategori": "Spor",
+      "soru": "Wimbledon'da kortların çimi turnuva sırasında kaç milimetre boyunda kesilir?",
+      "birim": "mm",
+      "cevap": 8,
+      "kisa_not": "1995'ten beri bu boy kullanılır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 236,
+      "kategori": "Spor",
+      "soru": "2010 Wimbledon'da oynanan ünlü Isner - Mahut maçı toplam kaç oyun (game) sürmüştür?",
+      "birim": "oyun",
+      "cevap": 183,
+      "kisa_not": "Son set 70-68 bitmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 237,
+      "kategori": "Spor",
+      "soru": "John Isner, 2010 Wimbledon'da Mahut'ye karşı oynadığı rekor maçta kaç ace atmıştır?",
+      "birim": "ace",
+      "cevap": 112,
+      "kisa_not": "Rakibi Mahut de 103 ace atmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 238,
+      "kategori": "Spor",
+      "soru": "Ronnie O'Sullivan 1997 Dünya Şampiyonası'ndaki en hızlı 147'lik serisini kaç saniyede tamamlamıştır?",
+      "birim": "saniye",
+      "cevap": 308,
+      "kisa_not": "5 dakika 8 saniye.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 239,
+      "kategori": "Spor",
+      "soru": "Felix Baumgartner 2012'de paraşütle stratosferden kaç metre yükseklikten atlamıştır?",
+      "birim": "metre",
+      "cevap": 38969,
+      "kisa_not": "Rekoru Uluslararası Havacılık Federasyonu onaylamıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 240,
+      "kategori": "Spor",
+      "soru": "Felix Baumgartner 2012'deki atlayışında serbest düşüşte saatte en fazla kaç kilometre hıza ulaşmıştır?",
+      "birim": "km/sa",
+      "cevap": 1357.6,
+      "kisa_not": "Ses hızının yaklaşık 1,25 katıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 241,
+      "kategori": "Spor",
+      "soru": "2002'de Madagaskar'da SO l'Emyrne, hakemi protesto için bir maçta kendi kalesine kaç gol atmıştır?",
+      "birim": "gol",
+      "cevap": 149,
+      "kisa_not": "Rakibi AS Adema maçı 149-0 kazanmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 242,
+      "kategori": "Spor",
+      "soru": "'Cep Herkülü' Naim Süleymanoğlu'nun boyu kaç santimetreydi?",
+      "birim": "cm",
+      "cevap": 147,
+      "kisa_not": "Ağırlığının üç katından fazlasını kaldırmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 243,
+      "kategori": "Spor",
+      "soru": "Zinedine Zidane, 2006 Dünya Kupası finalinde Materazzi'ye kafa attığı için kaçıncı dakikada atılmıştır?",
+      "birim": "dakika",
+      "cevap": 110,
+      "kisa_not": "Kupayı penaltılarla İtalya kazanmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 244,
+      "kategori": "Spor",
+      "soru": "Michael Jordan, NBA normal sezon maçlarında kariyeri boyunca toplam kaç sayı atmıştır?",
+      "birim": "sayı",
+      "cevap": 32292,
+      "kisa_not": "1072 maçta, maç başına 30,1 sayı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 245,
+      "kategori": "Spor",
+      "soru": "Bob Beamon 1968 Olimpiyatları'nda uzun atlama dünya rekorunu tek atlayışta kaç santimetre geliştirmiştir?",
+      "birim": "cm",
+      "cevap": 55,
+      "kisa_not": "8,90 metre atlamıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 246,
+      "kategori": "Spor",
+      "soru": "Lionel Messi 2012 yılında takvim yılı boyunca toplam kaç gol atmıştır?",
+      "birim": "gol",
+      "cevap": 91,
+      "kisa_not": "Gerd Müller'in 1972'deki 85 gollük rekorunu geçmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 247,
+      "kategori": "Spor",
+      "soru": "1893'te Andy Bowen ile Jack Burke arasındaki tarihin en uzun eldivenli boks maçı kaç raunt sürmüştür?",
+      "birim": "raunt",
+      "cevap": 110,
+      "kisa_not": "7 saatten uzun sürmüş, kazananı olmamıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 248,
+      "kategori": "Spor",
+      "soru": "Mike Tyson 1988'de Michael Spinks'i kaç saniyede nakavt etmiştir?",
+      "birim": "saniye",
+      "cevap": 91,
+      "kisa_not": "Spinks o güne kadar hiç yenilmemişti.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 249,
+      "kategori": "Spor",
+      "soru": "Sergey Bubka kariyeri boyunca sırıkla atlama dünya rekorunu kaç kez kırmıştır?",
+      "birim": "kez",
+      "cevap": 35,
+      "kisa_not": "17'si açık havada, 18'i salonda.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 250,
+      "kategori": "Spor",
+      "soru": "Kübalı Javier Sotomayor 1993'te yüksek atlamada kaç santimetreyi geçmiştir?",
+      "birim": "cm",
+      "cevap": 245,
+      "kisa_not": "Futbol kalesinin üst direğinden bile yüksektir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 251,
+      "kategori": "Spor",
+      "soru": "1912 Olimpiyat maratonuna başlayan Japon Shizo Kanakuri yarışı kaç yıl sonra bitirmiştir? (Tam yıl olarak)",
+      "birim": "yıl",
+      "cevap": 54,
+      "kisa_not": "54 yıl 8 ay 6 gün sonra, 1967'de bitiş çizgisini geçmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 252,
+      "kategori": "Spor",
+      "soru": "2017 Wimbledon Tenis Turnuvası'nda yaklaşık kaç kilogram çilek tüketileceği açıklanmıştır?",
+      "birim": "kg",
+      "cevap": 28000,
+      "kisa_not": "Yanında 10.000 litre krema ile.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 253,
+      "kategori": "Popüler kültür",
+      "soru": "Kemal Sunal kariyeri boyunca kaç sinema filminde rol almıştır?",
+      "birim": "film",
+      "cevap": 82,
+      "kisa_not": "76'sında başroldedir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 254,
+      "kategori": "Popüler kültür",
+      "soru": "Yüzüklerin Efendisi üçlemesinin ana çekimleri kaç gün sürmüştür?",
+      "birim": "gün",
+      "cevap": 274,
+      "kisa_not": "Üç film Yeni Zelanda'da birlikte çekilmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 255,
+      "kategori": "Popüler kültür",
+      "soru": "Hitchcock'un Sapık (Psycho) filmindeki duş sahnesi kaç ayrı kamera kurulumuyla çekilmiştir?",
+      "birim": "adet",
+      "cevap": 78,
+      "kisa_not": "Sahnede 52 kesme vardır; belgeseline 78/52 adı verilmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 256,
+      "kategori": "Popüler kültür",
+      "soru": "The Beatles'ın 1969'da bir çatıda verdiği son konser kaç dakika sürmüştür?",
+      "birim": "dakika",
+      "cevap": 42,
+      "kisa_not": "Londra'daki Apple binasının çatısında verilmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 257,
+      "kategori": "Popüler kültür",
+      "soru": "Ressam Bob Ross'un 'Resim Sevinci' (The Joy of Painting) programı toplam kaç bölümdür?",
+      "birim": "bölüm",
+      "cevap": 403,
+      "kisa_not": "1983-1994 arasında yayımlanmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 258,
+      "kategori": "Popüler kültür",
+      "soru": "1993 yapımı Jurassic Park filminde dinozorlar toplam yaklaşık kaç dakika görünür?",
+      "birim": "dakika",
+      "cevap": 15,
+      "kisa_not": "Film 127 dakikadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 259,
+      "kategori": "Popüler kültür",
+      "soru": "Jaws filminde köpekbalığı ilk kez tam olarak filmin yaklaşık kaçıncı dakikasında görünür?",
+      "birim": "dakika",
+      "cevap": 81,
+      "kisa_not": "Film yaklaşık iki saattir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 260,
+      "kategori": "Popüler kültür",
+      "soru": "1999'da NTT DoCoMo'nun çıkardığı ünlü ilk emoji setinde kaç adet emoji vardı?",
+      "birim": "adet",
+      "cevap": 176,
+      "kisa_not": "Bugün New York'taki MoMA müzesinin koleksiyonundadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 261,
+      "kategori": "Popüler kültür",
+      "soru": "Bir Oscar heykelciği yaklaşık kaç kilogramdır?",
+      "birim": "kg",
+      "cevap": 3.86,
+      "kisa_not": "Bronzdur, üzeri 24 ayar altın kaplıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 262,
+      "kategori": "Popüler kültür",
+      "soru": "Queen'in Bohemian Rhapsody şarkısı kaç saniyedir?",
+      "birim": "saniye",
+      "cevap": 355,
+      "kisa_not": "5 dakika 55 saniye.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 263,
+      "kategori": "Popüler kültür",
+      "soru": "Leonardo da Vinci'nin Son Akşam Yemeği duvar resminin genişliği kaç santimetredir?",
+      "birim": "cm",
+      "cevap": 880,
+      "kisa_not": "Milano'da bir manastırın yemekhane duvarındadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 264,
+      "kategori": "Popüler kültür",
+      "soru": "Picasso'nun Guernica tablosunun genişliği kaç santimetredir?",
+      "birim": "cm",
+      "cevap": 776.6,
+      "kisa_not": "Madrid'deki Reina Sofía Müzesi'ndedir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 265,
+      "kategori": "Popüler kültür",
+      "soru": "1980 yapımı The Blues Brothers (Cazcı Kardeşler) filminin çekiminde yaklaşık kaç otomobil parçalanmıştır?",
+      "birim": "adet",
+      "cevap": 103,
+      "kisa_not": "Bazı kaynaklar 104 der.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 266,
+      "kategori": "Popüler kültür",
+      "soru": "William Shakespeare'in kaç adet sonesi vardır?",
+      "birim": "adet",
+      "cevap": 154,
+      "kisa_not": "İlk kez 1609'da toplu olarak basılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 267,
+      "kategori": "Popüler kültür",
+      "soru": "Agatha Christie kaç adet polisiye roman yazmıştır?",
+      "birim": "adet",
+      "cevap": 66,
+      "kisa_not": "Öykü kitapları bu sayıya dahil değildir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 268,
+      "kategori": "Popüler kültür",
+      "soru": "Charlie Chaplin, Şehir Işıkları filminde çiçekçi kızla karşılaşma sahnesini kaç kez çektirmiştir?",
+      "birim": "kez",
+      "cevap": 342,
+      "kisa_not": "Film 1931'de gösterime girmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 269,
+      "kategori": "Popüler kültür",
+      "soru": "1982 yapımı Gandhi filminin cenaze sahnesinde, Guinness'e göre yaklaşık kaç figüran yer almıştır?",
+      "birim": "kişi",
+      "cevap": 300000,
+      "kisa_not": "Sahne filmde yalnızca birkaç dakika sürer.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 270,
+      "kategori": "Popüler kültür",
+      "soru": "İstiklal Marşı için açılan yarışmaya kaç adet şiir gönderilmiştir?",
+      "birim": "adet",
+      "cevap": 724,
+      "kisa_not": "Mehmet Akif para ödülü nedeniyle başta katılmamıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 271,
+      "kategori": "Popüler kültür",
+      "soru": "Orijinal Pac-Man atari oyununda alınabilecek en yüksek puan kaçtır?",
+      "birim": "puan",
+      "cevap": 3333360,
+      "kisa_not": "256. bölümde ekranın yarısı bozulur ve oyun biter.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 272,
+      "kategori": "Popüler kültür",
+      "soru": "Michelangelo'nun Davut heykelinin yüksekliği kaç santimetredir?",
+      "birim": "cm",
+      "cevap": 517,
+      "kisa_not": "Floransa'daki Akademi Galerisi'ndedir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 273,
+      "kategori": "Popüler kültür",
+      "soru": "Arthur Conan Doyle kaç adet Sherlock Holmes kısa öyküsü yazmıştır?",
+      "birim": "adet",
+      "cevap": 56,
+      "kisa_not": "Ayrıca dört Sherlock Holmes romanı vardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 274,
+      "kategori": "Popüler kültür",
+      "soru": "Yedi Harry Potter kitabının İngilizcesinde toplam yaklaşık kaç kelime vardır?",
+      "birim": "kelime",
+      "cevap": 1084170,
+      "kisa_not": "En uzunu Zümrüdüanka Yoldaşlığı'dır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 275,
+      "kategori": "Popüler kültür",
+      "soru": "Atatürk 1927'de Nutuk'u toplam yaklaşık kaç saatte okumuştur?",
+      "birim": "saat",
+      "cevap": 36.5,
+      "kisa_not": "15-20 Ekim arasında altı günde okunmuştur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 276,
+      "kategori": "Popüler kültür",
+      "soru": "Altı adet 2x4 LEGO parçası kaç farklı şekilde birleştirilebilir?",
+      "birim": "adet",
+      "cevap": 915103765,
+      "kisa_not": "Matematikçi Søren Eilers hesaplamıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 277,
+      "kategori": "Günlük hayat",
+      "soru": "Heinz ketçabının cam şişeden akış hızı en fazla saatte kaç kilometredir?",
+      "birim": "km/sa",
+      "cevap": 0.045,
+      "kisa_not": "Daha hızlı akan ketçap satışa çıkarılmaz.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 278,
+      "kategori": "Günlük hayat",
+      "soru": "James Dyson torbasız süpürgeyi başarana kadar kaç prototip yapmıştır?",
+      "birim": "adet",
+      "cevap": 5127,
+      "kisa_not": "5.126'sı başarısız olmuştur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 279,
+      "kategori": "Günlük hayat",
+      "soru": "Amerikalı Charles Osborne'un hıçkırığı aralıksız kaç yıl sürmüştür?",
+      "birim": "yıl",
+      "cevap": 68,
+      "kisa_not": "1922'de başlamıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 280,
+      "kategori": "Günlük hayat",
+      "soru": "330 ml'lik bir kutu klasik Coca-Cola'da kaç gram şeker vardır?",
+      "birim": "gram",
+      "cevap": 35,
+      "kisa_not": "Yaklaşık 7 çay kaşığıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 281,
+      "kategori": "Günlük hayat",
+      "soru": "Airbus A380'in 2006'daki tahliye testinde 873 kişi uçağı kaç saniyede boşaltmıştır?",
+      "birim": "saniye",
+      "cevap": 78,
+      "kisa_not": "Karanlıkta ve kapıların yalnızca yarısı kullanılarak yapılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 282,
+      "kategori": "Günlük hayat",
+      "soru": "2000 yılında çıkan efsane telefon Nokia 3310 kaç gramdır?",
+      "birim": "gram",
+      "cevap": 133,
+      "kisa_not": "2017'de çıkan yeni sürümü daha hafiftir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 283,
+      "kategori": "Günlük hayat",
+      "soru": "İlk ticari cep telefonu Motorola DynaTAC 8000X 1984'te kaç dolara satılıyordu?",
+      "birim": "dolar",
+      "cevap": 3995,
+      "kisa_not": "10 saat şarjla yaklaşık 30 dakika konuşulabiliyordu.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 284,
+      "kategori": "Günlük hayat",
+      "soru": "1947'de satılan ilk ticari mikrodalga fırın yaklaşık kaç kilogramdı?",
+      "birim": "kg",
+      "cevap": 340,
+      "kisa_not": "Boyu yaklaşık 1,8 metreydi.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 285,
+      "kategori": "Günlük hayat",
+      "soru": "1 kilogram sığır eti üretmek için ortalama kaç litre su harcanır?",
+      "birim": "litre",
+      "cevap": 15415,
+      "kisa_not": "Yemin yetiştirilmesi için gereken su dahildir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 286,
+      "kategori": "Günlük hayat",
+      "soru": "Bir adet margarita pizza üretmek için, malzemeleri dahil yaklaşık kaç litre su harcanır?",
+      "birim": "litre",
+      "cevap": 1259,
+      "kisa_not": "Su ayak izi hesabıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 287,
+      "kategori": "Günlük hayat",
+      "soru": "Lise öğrencisi Randy Gardner 1964'te biten deneyinde kaç saat uyumadan durmuştur?",
+      "birim": "saat",
+      "cevap": 264,
+      "kisa_not": "11 gün eder; Guinness bu rekoru artık izlemez.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 288,
+      "kategori": "Günlük hayat",
+      "soru": "Tarihin en kısa savaşı sayılan 1896'daki İngiltere - Zanzibar Savaşı yaklaşık kaç dakika sürmüştür?",
+      "birim": "dakika",
+      "cevap": 38,
+      "kisa_not": "Zanzibar'da sultanın sarayı top ateşine tutulmuştur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 289,
+      "kategori": "Günlük hayat",
+      "soru": "Bir ABD doları banknotu yırtılmadan önce yaklaşık kaç kez ileri geri katlanabilir?",
+      "birim": "kez",
+      "cevap": 4000,
+      "kisa_not": "Kâğıdı yüzde 75 pamuk, yüzde 25 ketendir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 290,
+      "kategori": "Günlük hayat",
+      "soru": "Tek bir QR koda en fazla kaç rakam sığdırılabilir?",
+      "birim": "rakam",
+      "cevap": 7089,
+      "kisa_not": "En büyük boy olan 40. sürümde, en düşük hata düzeltmeyle.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 291,
+      "kategori": "Günlük hayat",
+      "soru": "Bir insanın el tırnağı ayda ortalama kaç milimetre uzar?",
+      "birim": "mm",
+      "cevap": 3.47,
+      "kisa_not": "Ayak tırnağı ayda yalnızca 1,62 mm uzar.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 292,
+      "kategori": "Günlük hayat",
+      "soru": "Japon asker Hiroo Onoda, II. Dünya Savaşı bittikten sonra yaklaşık kaç yıl daha savaşmayı sürdürmüştür?",
+      "birim": "yıl",
+      "cevap": 29,
+      "kisa_not": "Filipinler'deki ormandan 1974'te çıkmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 293,
+      "kategori": "Günlük hayat",
+      "soru": "Concorde, 1996'daki rekor uçuşunda New York'tan Londra'ya yaklaşık kaç dakikada uçmuştur?",
+      "birim": "dakika",
+      "cevap": 173,
+      "kisa_not": "2 saat 52 dakika 59 saniye.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 294,
+      "kategori": "Günlük hayat",
+      "soru": "Bir Steinway piyano yaklaşık kaç parçadan oluşur?",
+      "birim": "adet",
+      "cevap": 12000,
+      "kisa_not": "Tellerin toplam gerilimi 20 ton kadardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 295,
+      "kategori": "Günlük hayat",
+      "soru": "Acı biber Carolina Reaper'ın 2017'de ölçülen ortalama acılığı kaç Scoville'dir?",
+      "birim": "Scoville",
+      "cevap": 1641183,
+      "kisa_not": "2023'te rekoru Pepper X almıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 296,
+      "kategori": "Günlük hayat",
+      "soru": "IBM'in 1956'da çıkardığı ilk sabit disk sürücüsünde kaç adet manyetik plaka vardı?",
+      "birim": "adet",
+      "cevap": 50,
+      "kisa_not": "Hepsi birlikte yalnızca 3,75 megabayt veri tutuyordu.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 297,
+      "kategori": "Günlük hayat",
+      "soru": "İskoçyalı Angus Barbieri 1965-66'da doktor gözetiminde kaç gün katı yemek yemeden yaşamıştır?",
+      "birim": "gün",
+      "cevap": 382,
+      "kisa_not": "Çok nadir bir tıbbi vakadır; denenmemelidir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 298,
+      "kategori": "Günlük hayat",
+      "soru": "Tarihin en uzun insanı Robert Wadlow'un ayakkabısı kaç santimetre uzunluğundaydı?",
+      "birim": "cm",
+      "cevap": 47,
+      "kisa_not": "Boyu 272 cm idi.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 299,
+      "kategori": "Günlük hayat",
+      "soru": "Lee Redmond'ın 2008'de ölçülen on tırnağının toplam uzunluğu kaç metredir?",
+      "birim": "metre",
+      "cevap": 8.65,
+      "kisa_not": "Tırnaklarını bir sonraki yıl trafik kazasında kaybetmiştir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 300,
+      "kategori": "Günlük hayat",
+      "soru": "Hostes Vesna Vulović 1972'de paraşütsüz kaç metreden düşüp sağ kurtulmuştur?",
+      "birim": "metre",
+      "cevap": 10160,
+      "kisa_not": "Guinness rekorudur.",
+      "ikinci_kontrol": "gecti"
     }
   ]
 }
