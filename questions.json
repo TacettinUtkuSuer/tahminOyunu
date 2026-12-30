@@ -1079,6 +1079,546 @@
       "cevap": 12.3,
       "kisa_not": "Kısa kenarı 8,8 mm'dir.",
       "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 121,
+      "kategori": "İkonik yapılar",
+      "soru": "Eyfel Kulesi'nin yapımı hangi yılda tamamlanmıştır?",
+      "birim": "yıl",
+      "cevap": 1889,
+      "kisa_not": "Paris'teki Dünya Fuarı için yapıldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 122,
+      "kategori": "İkonik yapılar",
+      "soru": "Çin'deki Şanghay Kulesi'nin yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 632,
+      "kisa_not": "128 katlıdır ve yükseldikçe burulan bir biçimi vardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 123,
+      "kategori": "İkonik yapılar",
+      "soru": "Tayvan'daki Taipei 101 gökdeleninin yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 508,
+      "kisa_not": "2004-2010 arasında dünyanın en yüksek binasıydı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 124,
+      "kategori": "İkonik yapılar",
+      "soru": "İzmit Körfezi'ndeki Osmangazi Köprüsü'nün iki kulesi arasındaki orta açıklık kaç metredir?",
+      "birim": "metre",
+      "cevap": 1550,
+      "kisa_not": "Köprünün toplam uzunluğu 2682 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 125,
+      "kategori": "İkonik yapılar",
+      "soru": "Yavuz Sultan Selim Köprüsü'nün iki kulesi arasındaki ana açıklık kaç metredir?",
+      "birim": "metre",
+      "cevap": 1408,
+      "kisa_not": "Üzerinde demir yolu için de yer ayrılmıştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 126,
+      "kategori": "İkonik yapılar",
+      "soru": "Süveyş Kanalı'nın bugünkü uzunluğu, tam sayıya yuvarlanmış olarak kaç kilometredir?",
+      "birim": "km",
+      "cevap": 193,
+      "kisa_not": "Akdeniz'i Kızıldeniz'e bağlar, 1869'da açıldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 127,
+      "kategori": "İkonik yapılar",
+      "soru": "İngiltere ile Fransa'yı bağlayan Manş Tüneli'nin toplam uzunluğu kaç kilometredir?",
+      "birim": "km",
+      "cevap": 50.45,
+      "kisa_not": "Yaklaşık 38 kilometresi deniz tabanının altındadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 128,
+      "kategori": "İkonik yapılar",
+      "soru": "Paris'teki Notre Dame Katedrali'nin iki çan kulesinin yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 69,
+      "kisa_not": "Kuleler 2019'daki yangından kurtarıldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 129,
+      "kategori": "İkonik yapılar",
+      "soru": "Barselona'daki Sagrada Familia'nın yapımına hangi yılda başlanmıştır?",
+      "birim": "yıl",
+      "cevap": 1882,
+      "kisa_not": "Gaudí projeyi bir yıl sonra devraldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 130,
+      "kategori": "İkonik yapılar",
+      "soru": "Berlin Duvarı hangi yılda yıkılmıştır?",
+      "birim": "yıl",
+      "cevap": 1989,
+      "kisa_not": "Duvar 28 yıl ayakta kaldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 131,
+      "kategori": "İkonik yapılar",
+      "soru": "İstanbul'daki Çamlıca Kulesi'nin, anteni dahil zeminden yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 369,
+      "kisa_not": "2021'de açıldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 132,
+      "kategori": "İkonik yapılar",
+      "soru": "Peru'daki Machu Picchu antik kenti deniz seviyesinden yaklaşık kaç metre yüksektedir?",
+      "birim": "metre",
+      "cevap": 2430,
+      "kisa_not": "15. yüzyılda İnkalar tarafından kuruldu.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 133,
+      "kategori": "Doğa",
+      "soru": "Avrupa'nın en yüksek zirvesi sayılan Elbrus Dağı'nın yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 5642,
+      "kisa_not": "Rusya'da, Kafkas Dağları'ndadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 134,
+      "kategori": "Doğa",
+      "soru": "Kuzey Amerika'nın en yüksek dağı Denali'nin yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 6190,
+      "kisa_not": "Alaska'dadır; değer 2015 ölçümüne aittir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 135,
+      "kategori": "Doğa",
+      "soru": "Vezüv Yanardağı Pompei kentini milattan sonra hangi yılda yok etmiştir?",
+      "birim": "yıl",
+      "cevap": 79,
+      "kisa_not": "Kent, metrelerce kül altında kaldığı için iyi korundu.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 136,
+      "kategori": "Doğa",
+      "soru": "Dünya ile Güneş arasındaki ortalama uzaklık kaç milyon kilometredir?",
+      "birim": "milyon km",
+      "cevap": 149.6,
+      "kisa_not": "Bu uzaklığa 1 astronomik birim denir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 137,
+      "kategori": "Doğa",
+      "soru": "Dünya'nın ekvator boyunca çevresi kaç kilometredir?",
+      "birim": "km",
+      "cevap": 40075,
+      "kisa_not": "Kutuplardan geçen çevre yaklaşık 40 008 km'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 138,
+      "kategori": "Doğa",
+      "soru": "Jüpiter'in Güneş etrafındaki bir turu yaklaşık kaç Dünya yılı sürer?",
+      "birim": "yıl",
+      "cevap": 11.9,
+      "kisa_not": "Kendi etrafında ise 10 saatten kısa sürede döner.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 139,
+      "kategori": "Doğa",
+      "soru": "İnsanda gebelik, son âdet tarihinden itibaren ortalama kaç gün sürer?",
+      "birim": "gün",
+      "cevap": 280,
+      "kisa_not": "40 hafta eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 140,
+      "kategori": "Doğa",
+      "soru": "Köpeklerde gebelik ortalama kaç gün sürer?",
+      "birim": "gün",
+      "cevap": 63,
+      "kisa_not": "Yaklaşık 9 hafta eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 141,
+      "kategori": "Doğa",
+      "soru": "Arkeolojide tarihleme için kullanılan karbon-14'ün yarı ömrü yaklaşık kaç yıldır?",
+      "birim": "yıl",
+      "cevap": 5730,
+      "kisa_not": "Yaklaşık 50 bin yıla kadar olan kalıntılarda işe yarar.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 142,
+      "kategori": "Doğa",
+      "soru": "Bir altın atomunun çekirdeğinde kaç adet proton bulunur?",
+      "birim": "adet",
+      "cevap": 79,
+      "kisa_not": "Periyodik tablodaki simgesi Au'dur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 143,
+      "kategori": "Doğa",
+      "soru": "Endonezya'daki Krakatoa Yanardağı'nın dünyaca ünlü büyük patlaması hangi yılda olmuştur?",
+      "birim": "yıl",
+      "cevap": 1883,
+      "kisa_not": "Patlama binlerce kilometre öteden duyuldu.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 144,
+      "kategori": "Doğa",
+      "soru": "Ay, yıldızlara göre Dünya'nın etrafındaki bir turunu yaklaşık kaç günde tamamlar?",
+      "birim": "gün",
+      "cevap": 27.3,
+      "kisa_not": "İki dolunay arası ise yaklaşık 29,5 gündür.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 145,
+      "kategori": "Spor",
+      "soru": "Yarı maraton kaç metredir?",
+      "birim": "metre",
+      "cevap": 21097.5,
+      "kisa_not": "Tam maratonun tam yarısıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 146,
+      "kategori": "Spor",
+      "soru": "Günümüzde verilen FIFA Dünya Kupası'nın ağırlığı kaç kilogramdır?",
+      "birim": "kg",
+      "cevap": 6.175,
+      "kisa_not": "Kupanın yüksekliği 36,8 cm'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 147,
+      "kategori": "Spor",
+      "soru": "Everest'in zirvesine ilk başarılı tırmanış hangi yılda yapılmıştır?",
+      "birim": "yıl",
+      "cevap": 1953,
+      "kisa_not": "Edmund Hillary ve Tenzing Norgay başardı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 148,
+      "kategori": "Spor",
+      "soru": "Fransa Bisiklet Turu (Tour de France) ilk kez hangi yılda düzenlenmiştir?",
+      "birim": "yıl",
+      "cevap": 1903,
+      "kisa_not": "Bir gazetenin satışını artırmak için başlatıldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 149,
+      "kategori": "Spor",
+      "soru": "Golf kurallarına göre bir oyuncu çantasında en fazla kaç adet sopa taşıyabilir?",
+      "birim": "adet",
+      "cevap": 14,
+      "kisa_not": "Fazlası ceza vuruşu getirir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 150,
+      "kategori": "Spor",
+      "soru": "Profesyonel beyzbolda iki kale (base) arasındaki mesafe kaç metredir?",
+      "birim": "metre",
+      "cevap": 27.43,
+      "kisa_not": "90 feet eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 151,
+      "kategori": "Spor",
+      "soru": "Ironman triatlonunun bisiklet etabı yaklaşık kaç kilometredir?",
+      "birim": "km",
+      "cevap": 180,
+      "kisa_not": "Öncesinde 3,8 km yüzme, sonrasında maraton koşusu vardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 152,
+      "kategori": "Spor",
+      "soru": "Uzatmasız bir NBA maçında toplam oyun süresi kaç dakikadır?",
+      "birim": "dakika",
+      "cevap": 48,
+      "kisa_not": "FIBA kurallarında 40 dakikadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 153,
+      "kategori": "Spor",
+      "soru": "Olimpiyatlarda klasik yayla okçulukta hedefe uzaklık kaç metredir?",
+      "birim": "metre",
+      "cevap": 70,
+      "kisa_not": "Hedefin çapı 122 cm'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 154,
+      "kategori": "Spor",
+      "soru": "Türkiye Futbol Federasyonu hangi yılda kurulmuştur?",
+      "birim": "yıl",
+      "cevap": 1923,
+      "kisa_not": "Aynı yıl FIFA'ya üye oldu.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 155,
+      "kategori": "Spor",
+      "soru": "Hentbolda penaltı atışı kaleye kaç metre uzaklıktan yapılır?",
+      "birim": "metre",
+      "cevap": 7,
+      "kisa_not": "Kale alanı çizgisi ise 6 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 156,
+      "kategori": "Spor",
+      "soru": "Buz hokeyi diskinin (pak) çapı kaç santimetredir?",
+      "birim": "cm",
+      "cevap": 7.62,
+      "kisa_not": "3 inç eder; kalınlığı 2,54 cm'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 157,
+      "kategori": "Popüler kültür",
+      "soru": "Harry Potter'ın Hogwarts trenine bindiği peronun numarası, ondalık sayıyla kaçtır?",
+      "birim": "peron",
+      "cevap": 9.75,
+      "kisa_not": "Peron dokuz üç çeyrek, Londra King's Cross istasyonundadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 158,
+      "kategori": "Popüler kültür",
+      "soru": "Michael Jackson'ın Thriller albümü hangi yılda çıkmıştır?",
+      "birim": "yıl",
+      "cevap": 1982,
+      "kisa_not": "Billie Jean ve Beat It de bu albümdedir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 159,
+      "kategori": "Popüler kültür",
+      "soru": "Tetris oyunu hangi yılda yaratılmıştır?",
+      "birim": "yıl",
+      "cevap": 1984,
+      "kisa_not": "Yaratıcısı Aleksey Pajitnov'dur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 160,
+      "kategori": "Popüler kültür",
+      "soru": "İlk Matrix filmi hangi yılda vizyona girmiştir?",
+      "birim": "yıl",
+      "cevap": 1999,
+      "kisa_not": "Başrolde Keanu Reeves vardı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 161,
+      "kategori": "Popüler kültür",
+      "soru": "İlk The Godfather (Baba) filmi hangi yılda vizyona girmiştir?",
+      "birim": "yıl",
+      "cevap": 1972,
+      "kisa_not": "Yönetmeni Francis Ford Coppola'dır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 162,
+      "kategori": "Popüler kültür",
+      "soru": "Sony'nin ilk Walkman'i hangi yılda satışa çıkmıştır?",
+      "birim": "yıl",
+      "cevap": 1979,
+      "kisa_not": "Modeli TPS-L2'ydi.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 163,
+      "kategori": "Popüler kültür",
+      "soru": "Mickey Mouse'un ünlendiği Steamboat Willie çizgi filmi hangi yılda gösterime girmiştir?",
+      "birim": "yıl",
+      "cevap": 1928,
+      "kisa_not": "Sesli çizgi filmlerin ilk örneklerindendir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 164,
+      "kategori": "Popüler kültür",
+      "soru": "Klasik Monopoly'de her oyuncu oyuna kaç dolarla başlar?",
+      "birim": "dolar",
+      "cevap": 1500,
+      "kisa_not": "Başlangıç karesinden her geçişte 200 dolar alınır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 165,
+      "kategori": "Popüler kültür",
+      "soru": "Standart bir tarot destesinde kaç adet kart vardır?",
+      "birim": "adet",
+      "cevap": 78,
+      "kisa_not": "22 büyük ve 56 küçük arkana.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 166,
+      "kategori": "Popüler kültür",
+      "soru": "Klasik Jenga oyununda kaç adet tahta blok vardır?",
+      "birim": "adet",
+      "cevap": 54,
+      "kisa_not": "3'erli 18 kat hâlinde dizilir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 167,
+      "kategori": "Popüler kültür",
+      "soru": "Satrançta oyunun başında tahtada iki oyuncunun toplam kaç adet taşı vardır?",
+      "birim": "adet",
+      "cevap": 32,
+      "kisa_not": "Tahtanın tam yarısı doludur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 168,
+      "kategori": "Popüler kültür",
+      "soru": "2003-2005 arasında yayımlanan orijinal Kurtlar Vadisi dizisi toplam kaç bölümdür?",
+      "birim": "bölüm",
+      "cevap": 97,
+      "kisa_not": "Pusu gibi devam dizileri bu sayıya dahil değildir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 169,
+      "kategori": "Günlük hayat",
+      "soru": "1 feet (ayak) kaç santimetredir?",
+      "birim": "cm",
+      "cevap": 30.48,
+      "kisa_not": "12 inç eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 170,
+      "kategori": "Günlük hayat",
+      "soru": "1 libre (pound) yaklaşık kaç gramdır?",
+      "birim": "gram",
+      "cevap": 453.6,
+      "kisa_not": "16 ons eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 171,
+      "kategori": "Günlük hayat",
+      "soru": "Türkiye'de otomobillerin uzun tip ön plakasının uzunluğu kaç santimetredir?",
+      "birim": "cm",
+      "cevap": 52,
+      "kisa_not": "Yüksekliği 11 cm'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 172,
+      "kategori": "Günlük hayat",
+      "soru": "1 dönüm (dekar) kaç metrekaredir?",
+      "birim": "m²",
+      "cevap": 1000,
+      "kisa_not": "10 dönüm 1 hektar eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 173,
+      "kategori": "Günlük hayat",
+      "soru": "1 TL madeni paranın çapı kaç milimetredir?",
+      "birim": "mm",
+      "cevap": 26.15,
+      "kisa_not": "5 TL'ninki 28,15 mm'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 174,
+      "kategori": "Günlük hayat",
+      "soru": "Türkiye'de evlere satılan standart büyük boy damacana su kaç litredir?",
+      "birim": "litre",
+      "cevap": 19,
+      "kisa_not": "5 ABD galonuna karşılık gelir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 175,
+      "kategori": "Günlük hayat",
+      "soru": "Standart bir A4 fotokopi kâğıdı paketinde kaç adet yaprak vardır?",
+      "birim": "adet",
+      "cevap": 500,
+      "kisa_not": "Bu miktara İngilizcede 'ream' denir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 176,
+      "kategori": "Günlük hayat",
+      "soru": "Bir grosa kaç adettir?",
+      "birim": "adet",
+      "cevap": 144,
+      "kisa_not": "12 düzine eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 177,
+      "kategori": "Günlük hayat",
+      "soru": "Tek katmanlı standart bir DVD'nin kapasitesi kaç gigabayttır?",
+      "birim": "GB",
+      "cevap": 4.7,
+      "kisa_not": "Bir CD'nin yaklaşık 7 katıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 178,
+      "kategori": "Günlük hayat",
+      "soru": "Bir cep telefonunun IMEI numarası kaç hanelidir?",
+      "birim": "hane",
+      "cevap": 15,
+      "kisa_not": "Telefonda *#06# tuşlanarak görülebilir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 179,
+      "kategori": "Günlük hayat",
+      "soru": "Türkiye'de evlerdeki prizlerin standart gerilimi kaç volttur?",
+      "birim": "volt",
+      "cevap": 230,
+      "kisa_not": "Frekansı 50 Hz'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 180,
+      "kategori": "Günlük hayat",
+      "soru": "365 günlük bir yılda toplam kaç dakika vardır?",
+      "birim": "dakika",
+      "cevap": 525600,
+      "kisa_not": "365 x 24 x 60.",
+      "ikinci_kontrol": "gecti"
     }
   ]
 }
