@@ -539,6 +539,546 @@
       "cevap": 735.5,
       "kisa_not": "75 kilogramı saniyede 1 metre kaldıran güçtür.",
       "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 61,
+      "kategori": "İkonik yapılar",
+      "soru": "New York'taki Empire State Binası kaç katlıdır?",
+      "birim": "kat",
+      "cevap": 102,
+      "kisa_not": "1931'de açıldı, yapımı yalnızca 410 gün sürdü.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 62,
+      "kategori": "İkonik yapılar",
+      "soru": "Londra'da Big Ben çanının bulunduğu Elizabeth Kulesi'nin yüksekliği, tam sayıya yuvarlanmış olarak kaç metredir?",
+      "birim": "metre",
+      "cevap": 96,
+      "kisa_not": "Çan odasına 334 basamakla çıkılır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 63,
+      "kategori": "İkonik yapılar",
+      "soru": "Tokyo Kulesi'nin yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 333,
+      "kisa_not": "Eyfel Kulesi'nden esinlenerek yapıldı, 1958'de açıldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 64,
+      "kategori": "İkonik yapılar",
+      "soru": "Tac Mahal'in, tepesindeki alem dahil yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 73,
+      "kisa_not": "Şah Cihan, eşi Mümtaz Mahal için yaptırdı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 65,
+      "kategori": "İkonik yapılar",
+      "soru": "Dolmabahçe Sarayı'nda, salonlar hariç kaç adet oda vardır?",
+      "birim": "adet",
+      "cevap": 285,
+      "kisa_not": "Ayrıca 46 salon bulunur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 66,
+      "kategori": "İkonik yapılar",
+      "soru": "15 Temmuz Şehitler (Boğaziçi) Köprüsü'nün iki kulesi arasındaki orta açıklık kaç metredir?",
+      "birim": "metre",
+      "cevap": 1074,
+      "kisa_not": "1973'te açıldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 67,
+      "kategori": "İkonik yapılar",
+      "soru": "Toronto'daki CN Kulesi'nin yüksekliği, tam sayıya yuvarlanmış olarak kaç metredir?",
+      "birim": "metre",
+      "cevap": 553,
+      "kisa_not": "Tam ölçüsü 553,33 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 68,
+      "kategori": "İkonik yapılar",
+      "soru": "New York'taki Brooklyn Köprüsü hangi yılda açılmıştır?",
+      "birim": "yıl",
+      "cevap": 1883,
+      "kisa_not": "Sağlamlığını göstermek için 1884'te üzerinden 21 fil geçirildi.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 69,
+      "kategori": "İkonik yapılar",
+      "soru": "Rio de Janeiro'daki Kurtarıcı İsa Heykeli'nin, kaidesi hariç yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 30,
+      "kisa_not": "Kaidesi 8 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 70,
+      "kategori": "İkonik yapılar",
+      "soru": "ABD'deki Rushmore Dağı'na oyulan başkan yüzlerinin her biri yaklaşık kaç metre yüksekliğindedir?",
+      "birim": "metre",
+      "cevap": 18,
+      "kisa_not": "60 feet; dört başkanın yüzü bulunur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 71,
+      "kategori": "İkonik yapılar",
+      "soru": "Kuala Lumpur'daki Petronas Kuleleri'nin yüksekliği, tam sayıya yuvarlanmış olarak kaç metredir?",
+      "birim": "metre",
+      "cevap": 452,
+      "kisa_not": "Tam ölçüsü 451,9 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 72,
+      "kategori": "İkonik yapılar",
+      "soru": "Çin Seddi'nin, bütün kollarıyla 2012'de açıklanan resmî toplam uzunluğu, tam sayıya yuvarlanmış olarak kaç kilometredir?",
+      "birim": "km",
+      "cevap": 21196,
+      "kisa_not": "Farklı hanedanların yaptığı bütün bölümler dahildir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 73,
+      "kategori": "Doğa",
+      "soru": "Dünyanın en yüksek ikinci dağı K2'nin yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 8611,
+      "kisa_not": "Pakistan-Çin sınırındadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 74,
+      "kategori": "Doğa",
+      "soru": "Afrika'nın en yüksek dağı Kilimanjaro'nun yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 5895,
+      "kisa_not": "Tanzanya'dadır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 75,
+      "kategori": "Doğa",
+      "soru": "Japonya'daki Fuji Dağı'nın yüksekliği kaç metredir?",
+      "birim": "metre",
+      "cevap": 3776,
+      "kisa_not": "Son olarak 1707'de patladı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 76,
+      "kategori": "Doğa",
+      "soru": "Halley Kuyruklu Yıldızı'nın Güneş'e bir sonraki en yakın geçişi hangi yılda olacaktır?",
+      "birim": "yıl",
+      "cevap": 2061,
+      "kisa_not": "Son geçişi 1986'daydı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 77,
+      "kategori": "Doğa",
+      "soru": "Işık boşlukta saniyede kaç kilometre yol alır?",
+      "birim": "km",
+      "cevap": 299792,
+      "kisa_not": "Dünya'nın çevresini saniyede yaklaşık 7,5 kez dolanabilir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 78,
+      "kategori": "Doğa",
+      "soru": "Ay'ın çapı yaklaşık kaç kilometredir?",
+      "birim": "km",
+      "cevap": 3474,
+      "kisa_not": "Dünya'nın çapının dörtte birinden biraz fazladır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 79,
+      "kategori": "Doğa",
+      "soru": "Saf altın yaklaşık kaç santigrat derecede erir?",
+      "birim": "°C",
+      "cevap": 1064,
+      "kisa_not": "Demir ise yaklaşık 1538 °C'de erir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 80,
+      "kategori": "Doğa",
+      "soru": "Yetişkin bir kedinin ağzında normalde kaç adet diş bulunur?",
+      "birim": "adet",
+      "cevap": 30,
+      "kisa_not": "Yavru kedilerde 26 süt dişi vardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 81,
+      "kategori": "Doğa",
+      "soru": "Merkür'ün Güneş etrafındaki bir turu yaklaşık kaç Dünya günü sürer?",
+      "birim": "gün",
+      "cevap": 88,
+      "kisa_not": "Güneş'in çevresini en hızlı dolanan gezegendir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 82,
+      "kategori": "Doğa",
+      "soru": "Neptün'ün Güneş etrafındaki bir turu yaklaşık kaç Dünya yılı sürer?",
+      "birim": "yıl",
+      "cevap": 165,
+      "kisa_not": "1846'daki keşfinden sonraki ilk turunu 2011'de tamamladı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 83,
+      "kategori": "Doğa",
+      "soru": "Bir insan vücut hücresinde normalde kaç adet kromozom bulunur?",
+      "birim": "adet",
+      "cevap": 46,
+      "kisa_not": "23 çift hâlindedir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 84,
+      "kategori": "Doğa",
+      "soru": "Bir zürafanın boynunda kaç adet omur bulunur?",
+      "birim": "adet",
+      "cevap": 7,
+      "kisa_not": "İnsandakiyle aynı sayıdadır, yalnızca çok daha uzundur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 85,
+      "kategori": "Spor",
+      "soru": "Futbolda ceza sahası, kale çizgisinden sahanın içine doğru kaç metre uzanır?",
+      "birim": "metre",
+      "cevap": 16.5,
+      "kisa_not": "18 yarda eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 86,
+      "kategori": "Spor",
+      "soru": "FIBA kurallarında üç sayı çizgisinin çembere en uzak mesafesi kaç metredir?",
+      "birim": "metre",
+      "cevap": 6.75,
+      "kisa_not": "NBA'de bu mesafe 7,24 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 87,
+      "kategori": "Spor",
+      "soru": "FIBA kurallarında basketbol sahasının uzunluğu kaç metredir?",
+      "birim": "metre",
+      "cevap": 28,
+      "kisa_not": "Genişliği 15 metredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 88,
+      "kategori": "Spor",
+      "soru": "Teniste filenin tam ortasındaki yüksekliği kaç santimetredir?",
+      "birim": "cm",
+      "cevap": 91.4,
+      "kisa_not": "Direk hizasında 107 cm'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 89,
+      "kategori": "Spor",
+      "soru": "Büyük erkekler gülle atmada kullanılan güllenin ağırlığı kaç kilogramdır?",
+      "birim": "kg",
+      "cevap": 7.26,
+      "kisa_not": "16 libre eder. Kadınlarda 4 kg'dır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 90,
+      "kategori": "Spor",
+      "soru": "Büyük erkekler cirit atmada kullanılan ciridin en az ağırlığı kaç gramdır?",
+      "birim": "gram",
+      "cevap": 800,
+      "kisa_not": "Kadınlarda 600 gramdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 91,
+      "kategori": "Spor",
+      "soru": "Naim Süleymanoğlu 1988 Seul Olimpiyatları'nda koparma ve silkmede toplam kaç kilogram kaldırarak altın madalya kazanmıştır?",
+      "birim": "kg",
+      "cevap": 342.5,
+      "kisa_not": "152,5 kg koparma ve 190 kg silkme; 60 kiloda yarışıyordu.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 92,
+      "kategori": "Spor",
+      "soru": "Hakan Şükür, 2002 Dünya Kupası üçüncülük maçında Güney Kore'ye golünü yaklaşık kaçıncı saniyede atmıştır?",
+      "birim": "saniye",
+      "cevap": 11,
+      "kisa_not": "Türkiye maçı 3-2 kazandı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 93,
+      "kategori": "Spor",
+      "soru": "Standart dart tahtasının dilimlerindeki sayıların toplamı kaçtır?",
+      "birim": "puan",
+      "cevap": 210,
+      "kisa_not": "1'den 20'ye kadar olan sayıların toplamıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 94,
+      "kategori": "Spor",
+      "soru": "Kaz tüyünden yapılan resmî bir badminton topunda kaç adet tüy bulunur?",
+      "birim": "adet",
+      "cevap": 16,
+      "kisa_not": "Topun ağırlığı yaklaşık 5 gramdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 95,
+      "kategori": "Spor",
+      "soru": "Bowlingde atış çizgisi ile ilk lobut arasındaki mesafe kaç metredir?",
+      "birim": "metre",
+      "cevap": 18.29,
+      "kisa_not": "60 feet eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 96,
+      "kategori": "Spor",
+      "soru": "Resmî bir masa tenisi topunun çapı kaç milimetredir?",
+      "birim": "mm",
+      "cevap": 40,
+      "kisa_not": "2000 yılına kadar 38 mm'ydi.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 97,
+      "kategori": "Popüler kültür",
+      "soru": "Squid Game dizisinin ilk sezonunda oyuna toplam kaç kişi katılır?",
+      "birim": "kişi",
+      "cevap": 456,
+      "kisa_not": "Ana karakter Gi-hun son numarayı taşır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 98,
+      "kategori": "Popüler kültür",
+      "soru": "Pokémon'un ilk neslinde toplam kaç adet Pokémon vardır?",
+      "birim": "adet",
+      "cevap": 151,
+      "kisa_not": "Listenin sonuncusu Mew'dür.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 99,
+      "kategori": "Popüler kültür",
+      "soru": "Bir okey takımında sahte okeyler dahil toplam kaç adet taş vardır?",
+      "birim": "adet",
+      "cevap": 106,
+      "kisa_not": "4 renk x 13 sayı x 2 takım, artı 2 sahte okey.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 100,
+      "kategori": "Popüler kültür",
+      "soru": "Bir tavla takımında iki oyuncunun toplam kaç adet pulu vardır?",
+      "birim": "adet",
+      "cevap": 30,
+      "kisa_not": "Her oyuncunun 15 pulu olur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 101,
+      "kategori": "Popüler kültür",
+      "soru": "Sertab Erener 2003 Eurovision'u kaç puanla kazanmıştır?",
+      "birim": "puan",
+      "cevap": 167,
+      "kisa_not": "İkinci Belçika yalnızca 2 puan gerideydi.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 102,
+      "kategori": "Popüler kültür",
+      "soru": "Barbie bebek ilk kez hangi yılda tanıtılmıştır?",
+      "birim": "yıl",
+      "cevap": 1959,
+      "kisa_not": "New York Oyuncak Fuarı'nda tanıtıldı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 103,
+      "kategori": "Popüler kültür",
+      "soru": "İlk Star Wars (Yıldız Savaşları) filmi hangi yılda vizyona girmiştir?",
+      "birim": "yıl",
+      "cevap": 1977,
+      "kisa_not": "Bugün serinin 4. bölümü sayılır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 104,
+      "kategori": "Popüler kültür",
+      "soru": "Pac-Man oyunu Japonya'da ilk kez hangi yılda piyasaya çıkmıştır?",
+      "birim": "yıl",
+      "cevap": 1980,
+      "kisa_not": "Yaratıcısı Toru Iwatani'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 105,
+      "kategori": "Popüler kültür",
+      "soru": "İlk James Bond sinema filmi Dr. No hangi yılda vizyona girmiştir?",
+      "birim": "yıl",
+      "cevap": 1962,
+      "kisa_not": "Bond'u Sean Connery canlandırdı.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 106,
+      "kategori": "Popüler kültür",
+      "soru": "Standart çift altılı domino takımında kaç adet taş vardır?",
+      "birim": "adet",
+      "cevap": 28,
+      "kisa_not": "Bunların 7'si çift taştır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 107,
+      "kategori": "Popüler kültür",
+      "soru": "İlk Toy Story (Oyuncak Hikâyesi) filmi hangi yılda vizyona girmiştir?",
+      "birim": "yıl",
+      "cevap": 1995,
+      "kisa_not": "Tamamı bilgisayarla yapılan ilk uzun metraj animasyondur.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 108,
+      "kategori": "Popüler kültür",
+      "soru": "Interstellar (Yıldızlararası) filmindeki su gezegeninde geçen 1 saat, Dünya'da kaç yıla eşittir?",
+      "birim": "yıl",
+      "cevap": 7,
+      "kisa_not": "Sebebi, gezegenin dev bir kara deliğe çok yakın olmasıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 109,
+      "kategori": "Günlük hayat",
+      "soru": "Altın fiyatında kullanılan 1 ons (troy ons) kaç gramdır?",
+      "birim": "gram",
+      "cevap": 31.1,
+      "kisa_not": "Mutfakta kullanılan ons ise yaklaşık 28,35 gramdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 110,
+      "kategori": "Günlük hayat",
+      "soru": "Su deniz seviyesinde kaç Fahrenheit derecede kaynar?",
+      "birim": "°F",
+      "cevap": 212,
+      "kisa_not": "32 °F'ta donar.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 111,
+      "kategori": "Günlük hayat",
+      "soru": "1 yarda kaç santimetredir?",
+      "birim": "cm",
+      "cevap": 91.44,
+      "kisa_not": "3 feet eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 112,
+      "kategori": "Günlük hayat",
+      "soru": "Bir günde toplam kaç saniye vardır?",
+      "birim": "saniye",
+      "cevap": 86400,
+      "kisa_not": "24 x 60 x 60.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 113,
+      "kategori": "Günlük hayat",
+      "soru": "Bir varil ham petrol yaklaşık kaç litredir?",
+      "birim": "litre",
+      "cevap": 159,
+      "kisa_not": "42 ABD galonu eder.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 114,
+      "kategori": "Günlük hayat",
+      "soru": "1 ABD galonu kaç litredir?",
+      "birim": "litre",
+      "cevap": 3.785,
+      "kisa_not": "İngiliz galonu daha büyüktür, yaklaşık 4,546 litredir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 115,
+      "kategori": "Günlük hayat",
+      "soru": "Elektrik faturasındaki 1 kilovatsaat kaç kilojul eder?",
+      "birim": "kJ",
+      "cevap": 3600,
+      "kisa_not": "1000 watt'ın 3600 saniyelik enerjisidir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 116,
+      "kategori": "Günlük hayat",
+      "soru": "1 inç kaç milimetredir?",
+      "birim": "mm",
+      "cevap": 25.4,
+      "kisa_not": "Ekran boyutları köşeden köşeye inçle ölçülür.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 117,
+      "kategori": "Günlük hayat",
+      "soru": "Yirmilik dişler dahil yetişkin bir insanda normalde kaç adet diş bulunur?",
+      "birim": "adet",
+      "cevap": 32,
+      "kisa_not": "Çocuklarda 20 süt dişi vardır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 118,
+      "kategori": "Günlük hayat",
+      "soru": "Türkiye'de satılan klasik boy kutu kola kaç mililitredir?",
+      "birim": "ml",
+      "cevap": 330,
+      "kisa_not": "İnce uzun kutular genellikle 250 ml'dir.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 119,
+      "kategori": "Günlük hayat",
+      "soru": "Türkiye'deki ana hat trenlerinde kullanılan standart ray açıklığı kaç milimetredir?",
+      "birim": "mm",
+      "cevap": 1435,
+      "kisa_not": "Dünyada en yaygın ray açıklığıdır.",
+      "ikinci_kontrol": "gecti"
+    },
+    {
+      "id": 120,
+      "kategori": "Günlük hayat",
+      "soru": "Nano SIM kartın uzun kenarı kaç milimetredir?",
+      "birim": "mm",
+      "cevap": 12.3,
+      "kisa_not": "Kısa kenarı 8,8 mm'dir.",
+      "ikinci_kontrol": "gecti"
     }
   ]
 }
