@@ -1,6 +1,7 @@
 // Oyunun saf kuralları: DOM ve Firebase bilmez, testleri tests/game.test.js içinde.
 
 export const COUNTS = [10, 15, 20];
+export const LIMITS = [15, 30, 45, 60, 90, 0]; // saniye, 0: süresiz
 export const POINTS = [100, 75, 55, 40, 25];
 export const POINTS_REST = 10;
 
@@ -35,19 +36,23 @@ function withRanks(sorted, same) {
 
 const byName = (a, b) => a.name.localeCompare(b.name, 'tr');
 
-/** Bir sorunun sonucu. Tahmin göndermeyen en sonda, sırasız ve 0 puan. */
+/**
+ * Bir sorunun sonucu. Uzaklık eşitse önce gönderen üst sırayı alır (tied: hız belirledi).
+ * Tahmin göndermeyen en sonda, sırasız ve 0 puan.
+ */
 export function scoreQuestion(players = {}, guesses = {}, answer) {
-  const rows = Object.entries(players).map(([id, p]) => ({ id, name: p.name, guess: guesses[id] }));
+  const rows = Object.entries(players).map(([id, p]) => ({ id, name: p.name, guess: guesses[id]?.value, at: guesses[id]?.at }));
   const answered = rows
     .filter((r) => typeof r.guess === 'number')
     .map((r) => ({ ...r, error: errorOf(r.guess, answer) }))
-    .sort((a, b) => a.error - b.error || byName(a, b));
+    .sort((a, b) => a.error - b.error || a.at - b.at || byName(a, b))
+    .map((r, i, all) => ({ ...r, tied: [all[i - 1], all[i + 1]].some((o) => o?.error === r.error) }));
   const missing = rows
     .filter((r) => typeof r.guess !== 'number')
     .sort(byName)
     .map((r) => ({ ...r, guess: null, error: null, rank: null, points: 0 }));
   return [
-    ...withRanks(answered, (a, b) => a.error === b.error)
+    ...withRanks(answered, (a, b) => a.error === b.error && a.at === b.at)
       .map((r) => ({ ...r, points: POINTS[r.rank - 1] ?? POINTS_REST })),
     ...missing,
   ];

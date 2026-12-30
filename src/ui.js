@@ -23,6 +23,30 @@ export function countUp(el, target, ms = 1100) {
   step(start);
 }
 
+/** "12,4 sn" ya da bilinmiyorsa boş. Yalnızca hızın sırayı belirlediği satırlarda gösterilir. */
+export const speed = (row, room) => {
+  const ms = row.at - room.startedAt;
+  return row.tied && ms >= 0 ? `${(ms / 1000).toFixed(1).replace('.', ',')} sn` : '';
+};
+
+/** Geri sayımı çizer; süre bitince true döner. */
+export function drawClock(ms) {
+  const el = $('#clock');
+  if (el && ms !== Infinity) {
+    const seconds = Math.max(0, Math.ceil(ms / 1000));
+    el.textContent = `⏱ ${seconds}`;
+    el.classList.toggle('hurry', seconds <= 5);
+  }
+  return ms <= 0;
+}
+
+/** Final açılışı: liste sondan başa, sonra 3., 2., 1. TV ve telefonlar aynı süreyi kullanır. */
+export const finalTiming = (listLength) => {
+  const step = Math.min(0.6, 5 / Math.max(1, listLength));
+  const podium = 0.4 + listLength * step;
+  return { step, podium, total: podium + 4 };
+};
+
 export function confetti() {
   if (calm) return;
   const colors = ['#ffd166', '#4cc9f0', '#ef476f', '#06d6a0', '#ffffff'];

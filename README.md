@@ -91,13 +91,13 @@ Adın belirdiyse kurulum tamam.
 
 1. Bilgisayarı televizyona bağla, master adresini aç, `F11` ile tam ekran yap.
 2. Herkes QR kodu okutup adını yazar.
-3. **10 / 15 / 20 soru başlat** düğmelerinden birine bas. Soru televizyonda ve telefonlarda aynı anda çıkar.
-4. Herkes tahminini gönderir; kilitlenene kadar değiştirebilir. Cevap verenlerin adı televizyonda yeşil yanar.
-5. **Cevaplar** düğmesine bas: girişler kilitlenir, ardından doğru cevap ve puanlar açılır. O ana kadar göndermeyen 0 alır.
-6. **Sonraki soru** ile devam et; son soruda **Kazananı göster** çıkar.
+3. **Süre** kutusundan soru başına süreyi seç (15-90 saniye ya da süresiz), sonra **10 / 15 / 20 soru başlat** düğmelerinden birine bas. Soru televizyonda ve telefonlarda aynı anda çıkar.
+4. Herkes süre dolmadan tahminini gönderir; kilitlenene kadar değiştirebilir. Cevap verenlerin adı televizyonda yeşil yanar.
+5. Süre dolunca girişler kendiliğinden kilitlenir ve doğru cevap açılır. Beklemek istemezsen **Cevaplar** düğmesine bas. O ana kadar göndermeyen 0 alır.
+6. **Sonraki soru** ile devam et. Puanlar oyun bitene kadar gizlidir; son soruda **Kazananı göster** düğmesi sıralamayı sondan başa açar.
 
 **Puanlar:** 1. → 100, 2. → 75, 3. → 55, 4. → 40, 5. → 25, sonrakiler → 10, göndermeyen → 0.
-Doğru cevaba uzaklığı aynı olanlar aynı puanı alır, sonraki sıra atlanır (1, 1, 3).
+Doğru cevaba uzaklığı aynı olanlardan önce gönderen üst sırayı alır. Tahminini değiştirenin son gönderdiği an sayılır. Toplam puanı eşit olanlar kazananlığı paylaşır.
 
 **Sayı yazma:** `1,25` ile `1.25` aynıdır. Binlik ayırıcı yoktur: bin iki yüz elli için `1250` yaz. Birim sorudadır.
 
@@ -112,6 +112,7 @@ Doğru cevaba uzaklığı aynı olanlar aynı puanı alır, sonraki sıra atlan�
 | "Kurulum tamamlanmadı" | `src/firebaseConfig.js` içinde `databaseURL` boş. Yeni kaydettiysen 10 dakika bekleyip yenile. |
 | "Veritabanı izin vermedi" | Bölüm 2, 9-12. adımları tekrarla, **Publish** demeyi unutma. |
 | "Bağlantı kuruluyor…" kalıyor | İnterneti ve `databaseURL` adresinin eksiksiz olduğunu kontrol et. |
+| "Firebase izin vermedi" | Kurallar eski kalmıştır. Bölüm 2, 9-12. adımları güncel dosyayla tekrarla. |
 | "yeterli soru yok" | Soru geçmişini sıfırla veya `questions.json` dosyasına soru ekle. |
 
 Parola olmadığı için master adresini bilen herkes oyunu yönetebilir; o adresi oyuncularla paylaşma.

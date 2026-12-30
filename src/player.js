@@ -1,6 +1,6 @@
-import { joinRoom, sendGuess } from './firebase.js';
+import { joinRoom, sendGuess, timeLeft } from './firebase.js';
 import { formatNumber, parseGuess, scoreQuestion, standings } from './game.js';
-import { $, MEDALS, app, confetti, countUp, esc } from './ui.js';
+import { $, MEDALS, app, confetti, countUp, drawClock, esc, finalTiming, speed } from './ui.js';
 
 const STORE = 'tahmin.playerId';
 const urlId = new URLSearchParams(location.hash.split('?')[1]).get('p');
@@ -9,6 +9,8 @@ const storedId = localStorage.getItem(STORE);
 let room = null;
 let playerId = storedId;
 let screen = null;
+let timer;
+let finalTimer;
 
 function remember(id) {
   playerId = id;
@@ -22,6 +24,7 @@ export function render(next) {
   const key = me ? [room.status, room.gameId, room.currentIndex].join('|') : 'join';
   if (key !== screen) {
     screen = key;
+    clearInterval(timer);
     if (!me) joinScreen();
     else {
       remember(playerId);
@@ -95,10 +98,10 @@ const progress = () => `Soru ${room.currentIndex + 1} / ${room.questionCount}`;
 
 function question(me) {
   const q = current();
-  const sent = guessesFor(q)[playerId];
+  const sent = guessesFor(q)[playerId]?.value;
   app.innerHTML = `
     <main class="play">
-      <div class="bar"><span>${progress()}</span><span>${esc(me.name)}</span></div>
+      <div class="bar"><span>${progress()}</span><b id="clock" class="clock"></b><span>${esc(me.name)}</span></div>
       <h2 class="q pop">${esc(q.soru)}</h2>
       <form id="guess" class="stack">
         <label class="unitfield">
@@ -136,10 +139,24 @@ function question(me) {
   showPreview();
   if (sent != null) showSent(sent);
 
+  const tick = () => {
+    if (!drawClock(timeLeft(room))) {
+      input.disabled = button.disabled = false;
+      return;
+    }
+    if (button.disabled) return;
+    input.disabled = button.disabled = true;
+    if (guessesFor(q)[playerId] == null) fail('Süre doldu, tahmin göndermedin.');
+  };
+  tick();
+  timer = setInterval(tick, 200);
+
   $('#guess').onsubmit = async (event) => {
     event.preventDefault();
     const n = parseGuess(input.value);
     if (n === null) { fail('Geçerli bir sayı yaz.'); input.focus(); return; }
+    // Aynı sayıyı yeniden göndermek gönderim anını geciktirmesin.
+    if (guessesFor(q)[playerId]?.value === n) { showSent(n); return; }
     const mine = ++latest;
     state.className = 'state';
     state.textContent = 'Gönderiliyor…';
@@ -154,40 +171,47 @@ function question(me) {
 
 function locked() {
   const q = current();
-  const sent = guessesFor(q)[playerId];
+  const sent = guessesFor(q)[playerId]?.value;
   app.innerHTML = `
     <main class="center">
       <div class="logo drop">🔒</div>
-      <h1>Süre doldu</h1>
+      <h1>Tahminler kilitlendi</h1>
       <p>${sent == null ? 'Tahmin göndermedin.' : `Tahminin: <b>${formatNumber(sent)} ${esc(q.birim)}</b>`}</p>
     </main>`;
 }
 
-function revealed() {
+function revealed(me) {
   const q = current();
   const rows = scoreQuestion(room.players, guessesFor(q), q.cevap);
   const mine = rows.find((r) => r.id === playerId);
-  const overall = standings(room).find((r) => r.id === playerId);
-  const best = rows.filter((r) => r.rank === 1);
   app.innerHTML = `
     <main class="play">
-      <div class="bar"><span>${progress()}</span><span>Toplam ${overall.total} puan · ${overall.rank}. sıra</span></div>
+      <div class="bar"><span>${progress()}</span><span>${esc(me.name)}</span></div>
       <p class="muted">${esc(q.soru)}</p>
       <div class="answer pop"><small>Doğru cevap</small><strong><span id="answer"></span> ${esc(q.birim)}</strong></div>
       <div class="result pop late">
         ${mine.rank
-    ? `<b>${MEDALS[mine.rank] ?? ''} ${mine.rank}. oldun</b><span class="points">+${mine.points}</span>`
-    : '<b>Tahmin göndermedin</b><span class="points">0</span>'}
+    ? `<b>${MEDALS[mine.rank] ?? ''} Bu soruda ${mine.rank}. oldun</b>`
+    : '<b>Tahmin göndermedin</b>'}
       </div>
-      ${best.length ? `<p class="late pop">${best[0].error === 0 ? 'Tam bilen' : 'En yakın'}:
-        <b>${best.map((r) => esc(r.name)).join(', ')}</b> (${formatNumber(best[0].guess)}${best.some((r) => r.guess !== best[0].guess) ? ' ve eşit uzaklıkta' : ''})</p>` : ''}
-      <ol class="rows">${rows.map((r) => row(r, r.guess === null ? '—' : formatNumber(r.guess), `+${r.points}`)).join('')}</ol>
+      <ol class="rows">${rows.map((r) => row(r, speed(r, room), r.guess === null ? '—' : formatNumber(r.guess))).join('')}</ol>
       ${q.kisa_not ? `<p class="muted">${esc(q.kisa_not)}</p>` : ''}
     </main>`;
   countUp($('#answer'), q.cevap);
 }
 
 function finished() {
+  // Kazananı telefon değil televizyon açıklasın.
+  const rest = standings(room).filter((r) => r.rank > 3).length;
+  app.innerHTML = `
+    <main class="center"><div class="logo pulse">🏆</div><h1>Kazanan açıklanıyor…</h1>
+      <p class="muted">Televizyona bak!</p></main>`;
+  clearTimeout(finalTimer);
+  const shown = screen;
+  finalTimer = setTimeout(() => { if (screen === shown) finalResults(); }, finalTiming(rest).total * 1000);
+}
+
+function finalResults() {
   const rows = standings(room);
   const mine = rows.find((r) => r.id === playerId);
   const winners = rows.filter((r) => r.rank === 1);
@@ -202,6 +226,6 @@ function finished() {
   if (mine.rank === 1) confetti();
 }
 
-const row = (r, middle, points) => `
+const row = (r, middle, last) => `
   <li class="${r.id === playerId ? 'me' : ''}"><i>${r.rank ?? '–'}</i><b>${esc(r.name)}</b>
-    <span>${middle}</span><em>${points}</em></li>`;
+    <span>${middle}</span><em>${last}</em></li>`;

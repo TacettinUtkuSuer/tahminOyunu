@@ -7,6 +7,8 @@
         "gameId": { ".write": true },
         "questionCount": { ".write": true, ".validate": "newData.isNumber()" },
         "currentIndex": { ".write": true, ".validate": "newData.isNumber()" },
+        "limit": { ".write": true, ".validate": "newData.isNumber() && newData.val() >= 0" },
+        "startedAt": { ".write": true, ".validate": "newData.isNumber()" },
         "playedCount": { ".write": true, ".validate": "newData.isNumber()" },
         "questionIds": { ".write": true },
         "questions": { ".write": true },
@@ -21,8 +23,11 @@
           ".write": "!newData.exists()",
           "$question": {
             "$player": {
-              ".write": "newData.exists() && root.child('rooms').child($room).child('status').val() == 'question' && root.child('rooms').child($room).child('players').child($player).exists() && $question == 'q_' + root.child('rooms').child($room).child('questionIds').child('' + root.child('rooms').child($room).child('currentIndex').val()).val()",
-              ".validate": "newData.isNumber()"
+              ".write": "newData.exists() && root.child('rooms').child($room).child('status').val() == 'question' && root.child('rooms').child($room).child('players').child($player).exists() && $question == 'q_' + root.child('rooms').child($room).child('questionIds').child('' + root.child('rooms').child($room).child('currentIndex').val()).val() && (root.child('rooms').child($room).child('limit').val() == 0 || now <= root.child('rooms').child($room).child('startedAt').val() + root.child('rooms').child($room).child('limit').val() * 1000 + 1000)",
+              ".validate": "newData.hasChildren(['value', 'at'])",
+              "value": { ".validate": "newData.isNumber()" },
+              "at": { ".validate": "newData.val() == now" },
+              "$other": { ".validate": false }
             }
           }
         },

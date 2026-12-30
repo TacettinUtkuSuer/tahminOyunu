@@ -1,11 +1,13 @@
 import qrcode from '../vendor/qrcode.mjs';
-import { revealIfLocked, updateRoom } from './firebase.js';
+import { moveStatus, serverTimestamp, timeLeft, updateRoom } from './firebase.js';
 import {
-  COUNTS, formatNumber, pickQuestions, playedCount, scoreQuestion, standings, validQuestions,
+  COUNTS, LIMITS, formatNumber, pickQuestions, playedCount, scoreQuestion, standings, validQuestions,
 } from './game.js';
-import { $, MEDALS, app, confetti, countUp, esc } from './ui.js';
+import { $, MEDALS, app, confetti, countUp, drawClock, esc, finalTiming, speed } from './ui.js';
 
 const STORE = 'tahmin.usedQuestions';
+const LIMIT_STORE = 'tahmin.limit';
+const GRACE_MS = 700; // son saniyede gönderilen tahmin yoldayken kilitleme
 const LOCK_MS = 1800; // kilit ekranı ile cevabın açılması arası
 const joinUrl = location.href.split('#')[0].replace(/index\.html$/, '');
 
@@ -14,6 +16,7 @@ let screen = null;
 let pool = null; // null: yükleniyor, false: okunamadı
 let busyUntil = 0;
 let revealTimer;
+let clockTimer;
 
 const used = () => JSON.parse(localStorage.getItem(STORE) ?? '[]');
 const markUsed = (id) => {
@@ -31,6 +34,7 @@ export function render(next) {
   if (key !== screen) {
     screen = key;
     clearTimeout(revealTimer);
+    clearInterval(clockTimer);
     ({ question, locked, revealed, finished }[room.status] ?? lobby)();
   }
   refresh();
@@ -67,7 +71,9 @@ app.addEventListener('click', async (event) => {
     else await actions[act]?.();
   } catch (error) {
     console.error(error);
-    alert('İşlem kaydedilemedi. İnternet bağlantısını kontrol edip tekrar dene.');
+    alert(/permission/i.test(error.code ?? error.message)
+      ? 'Firebase izin vermedi. README.md dosyasındaki "Kuralları yapıştır" adımını güncel dosyayla tekrarla.'
+      : 'İşlem kaydedilemedi. İnternet bağlantısını kontrol edip tekrar dene.');
   }
 });
 
@@ -80,6 +86,7 @@ const controls = (primary, { undo = true, finish = true } = {}) => `
 
 const header = () => `
   <header class="bar"><span class="badge">Soru ${room.currentIndex + 1} / ${room.questionCount}</span>
+    <b id="clock" class="clock"></b>
     <span class="muted">${esc(joinUrl.replace(/^https?:\/\//, ''))}</span></header>`;
 
 // ---- Lobi ----
@@ -102,13 +109,20 @@ function lobby() {
       </section>
     </main>
     <footer class="controls">
-      <div class="group">${COUNTS.map((n) => `<button class="btn primary" data-start="${n}">${n} soru başlat</button>`).join('')}</div>
+      <div class="group">${COUNTS.map((n) => `<button class="btn primary" data-start="${n}">${n} soru başlat</button>`).join('')}
+        <label class="limit">Süre
+          <select id="limit">${LIMITS.map((s) => `<option value="${s}">${s ? `${s} saniye` : 'Süresiz'}</option>`).join('')}</select>
+        </label></div>
       <span id="pool" class="muted" aria-live="polite"></span>
       <div class="group">
         <button class="btn" data-act="clearPlayers">Oyuncuları temizle</button>
         <button class="btn" data-act="resetHistory">Soru geçmişini sıfırla</button>
       </div>
     </footer>`;
+  const limit = $('#limit');
+  const saved = Number(localStorage.getItem(LIMIT_STORE) ?? 30);
+  limit.value = LIMITS.includes(saved) ? saved : 30;
+  limit.onchange = () => localStorage.setItem(LIMIT_STORE, limit.value);
   loadPool();
 }
 
@@ -134,6 +148,7 @@ function showPool(warning) {
 }
 
 async function startGame(count) {
+  const limit = Number($('#limit').value);
   await loadPool(); // yeni eklenen sorular da sayılsın
   if (!pool) return;
   const picked = pickQuestions(pool, used(), count);
@@ -144,8 +159,9 @@ async function startGame(count) {
     return;
   }
   await updateRoom({
-    status: 'question',
+    ...openQuestion(),
     gameId: Date.now(),
+    limit,
     questionCount: count,
     currentIndex: 0,
     playedCount: null,
@@ -170,6 +186,9 @@ actions.clearPlayers = () => {
 
 // ---- Oyun ----
 
+/** Soruyu tahmine açar; süre her açılışta baştan başlar. */
+const openQuestion = () => ({ status: 'question', startedAt: serverTimestamp() });
+
 function question() {
   const q = current();
   markUsed(q.id);
@@ -183,6 +202,15 @@ function question() {
       <ul id="players" class="chips small"></ul>
     </main>
     ${controls('<button class="btn primary big" data-act="lock">Cevaplar</button>', { undo: room.currentIndex > 0 })}`;
+  const tick = () => {
+    const left = timeLeft(room);
+    drawClock(left);
+    if (left > -GRACE_MS) return;
+    clearInterval(clockTimer);
+    moveStatus('question', 'locked').catch(console.error);
+  };
+  tick();
+  clockTimer = setInterval(tick, 200);
 }
 
 function locked() {
@@ -190,7 +218,7 @@ function locked() {
     ${header()}
     <main class="stage"><div class="logo drop">🔒</div><h1 class="pop">Tahminler kilitlendi</h1></main>
     ${controls('<button class="btn primary big" disabled>Cevap geliyor…</button>')}`;
-  revealTimer = setTimeout(() => revealIfLocked().catch(console.error), LOCK_MS);
+  revealTimer = setTimeout(() => moveStatus('locked', 'revealed').catch(console.error), LOCK_MS);
 }
 
 function revealed() {
@@ -206,17 +234,14 @@ function revealed() {
         <p class="muted">${esc(q.soru)}</p>
         <div class="answer pop"><small>Doğru cevap</small><strong><span id="answer"></span> ${esc(q.birim)}</strong></div>
         ${q.kisa_not ? `<p class="note">${esc(q.kisa_not)}</p>` : ''}
-        <h2>Genel durum (ilk 3)</h2>
-        <ol class="rows compact">${standings(room).slice(0, 3).map((r) => `
-          <li><i>${r.rank}</i><b>${esc(r.name)}</b><span></span><em>${r.total}</em></li>`).join('')}</ol>
       </section>
       <section>
         <h2>Kim bilmiş?</h2>
         <ol class="rows ${rows.length > 6 ? 'compact' : ''} ${rows.length > 9 ? 'two' : ''}">${rows.map((r, i) => `
           <li class="slide ${r.rank === 1 ? 'first' : ''}" style="animation-delay:${1.2 + (rows.length - 1 - i) * step}s">
             <i>${MEDALS[r.rank] ?? r.rank ?? '–'}</i><b>${esc(r.name)}</b>
-            <span>${r.guess === null ? 'göndermedi' : r.error === 0 ? 'Tam isabet!' : formatNumber(r.guess)}</span>
-            <em>+${r.points}</em></li>`).join('')}</ol>
+            <span>${speed(r, room)}</span>
+            <em>${r.guess === null ? 'göndermedi' : r.error === 0 ? 'Tam isabet!' : formatNumber(r.guess)}</em></li>`).join('')}</ol>
       </section>
     </main>
     ${controls(last
@@ -228,22 +253,24 @@ function revealed() {
 function finished() {
   const rows = standings(room);
   const anyPoints = rows.some((r) => r.total > 0);
+  const rest = rows.filter((r) => !anyPoints || r.rank > 3);
+  const timing = finalTiming(rest.length);
   const places = anyPoints ? [2, 1, 3].map((rank) => [rank, rows.filter((r) => r.rank === rank)]) : [];
   app.innerHTML = `
     <main class="stage">
       <h1>${anyPoints ? '🏆 Kazanan' : 'Oyun bitti'}</h1>
-      <div class="podium">${places.filter(([, list]) => list.length).map(([rank, list]) => `
+      <div class="podium" style="--start:${timing.podium}s">${places.filter(([, list]) => list.length).map(([rank, list]) => `
         <div class="place p${rank}"><b>${list.map((r) => esc(r.name)).join('<br>')}</b>
           <div>${MEDALS[rank]}<small>${list[0].total} puan</small></div></div>`).join('')}</div>
-      <ol class="rows compact columns">${rows.filter((r) => !anyPoints || r.rank > 3).map((r) => `
-        <li><i>${r.rank}</i><b>${esc(r.name)}</b><span></span><em>${r.total}</em></li>`).join('')}</ol>
+      <ol class="rows compact columns">${rest.map((r, i) => `
+        <li class="slide" style="animation-delay:${0.4 + (rest.length - 1 - i) * timing.step}s"><i>${r.rank}</i><b>${esc(r.name)}</b><span></span><em>${r.total}</em></li>`).join('')}</ol>
     </main>
     ${controls('<button class="btn primary big" data-act="newGame">Yeni oyun</button>', { finish: false })}`;
-  if (anyPoints) setTimeout(() => { if (room.status === 'finished') confetti(); }, 2200);
+  if (anyPoints) setTimeout(() => { if (room.status === 'finished') confetti(); }, (timing.podium + 2.8) * 1000);
 }
 
 actions.lock = () => updateRoom({ status: 'locked' });
-actions.next = () => updateRoom({ status: 'question', currentIndex: room.currentIndex + 1 });
+actions.next = () => updateRoom({ ...openQuestion(), currentIndex: room.currentIndex + 1 });
 
 actions.finish = () => {
   const last = room.status === 'revealed' && room.currentIndex + 1 >= room.questionCount;
@@ -252,18 +279,19 @@ actions.finish = () => {
 };
 
 actions.undo = () => {
-  if (room.status === 'locked') return updateRoom({ status: 'question' });
+  if (room.status === 'locked') return updateRoom(openQuestion());
   if (room.status === 'revealed') {
     if (!confirm('Soru yeniden tahmine açılsın mı? Oyuncular cevabı görmüş olabilir.')) return;
-    return updateRoom({ status: 'question' });
+    return updateRoom(openQuestion());
   }
   if (room.status === 'finished') {
-    return updateRoom({ status: room.playedCount > room.currentIndex ? 'revealed' : 'question', playedCount: null });
+    const open = room.playedCount > room.currentIndex ? { status: 'revealed' } : openQuestion();
+    return updateRoom({ ...open, playedCount: null });
   }
   if (room.currentIndex > 0) return updateRoom({ status: 'revealed', currentIndex: room.currentIndex - 1 });
 };
 
 actions.newGame = () => updateRoom({
-  status: 'lobby', gameId: null, questionCount: null, currentIndex: null, playedCount: null,
+  status: 'lobby', gameId: null, questionCount: null, currentIndex: null, playedCount: null, limit: null, startedAt: null,
   questionIds: null, questions: null, guesses: null,
 });

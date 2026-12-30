@@ -24,22 +24,38 @@ test('sayı gösterimi', () => {
   assert.equal(formatNumber(-0.5), '−0,5');
 });
 
+// Tahminler gönderim sırasına göre verilir: [ad, değer] -> { ad: { value, at } }
+const sent = (...list) => Object.fromEntries(list.map(([name, value], i) => [name, { value, at: 1000 + i }]));
+
 test('puan sıraya göre sabit, 6. ve sonrası 10, göndermeyen 0', () => {
   const rows = scoreQuestion(people('a', 'b', 'c', 'd', 'e', 'f', 'g', 'x'),
-    { a: 100, b: 101, c: 103, d: 110, e: 200, f: 900, g: 5000 }, 100);
+    sent(['g', 5000], ['f', 900], ['e', 200], ['d', 110], ['c', 103], ['b', 101], ['a', 100]), 100);
   assert.deepEqual(rows.map((r) => r.points), [100, 75, 55, 40, 25, 10, 10, 0]);
   assert.equal(rows.at(-1).rank, null);
+  assert.ok(rows.every((r) => !r.tied));
 });
 
-test('aynı cevap ve aynı fark aynı puanı alır, sonraki sıra atlanır', () => {
-  assert.deepEqual(brief(scoreQuestion(people('a', 'b', 'c'), { a: 90, b: 90, c: 50 }, 100)),
+test('uzaklık eşitse hızlı olan üst sırayı alır', () => {
+  const rows = scoreQuestion(people('a', 'b', 'c'), sent(['b', 90], ['c', 50], ['a', 90]), 100);
+  assert.deepEqual(brief(rows), [['b', 1, 100], ['a', 2, 75], ['c', 3, 55]]);
+  assert.deepEqual(rows.map((r) => r.tied), [true, true, false]);
+  assert.deepEqual(brief(scoreQuestion(people('a', 'b'), sent(['b', 1.1], ['a', 1.3]), 1.2)),
+    [['b', 1, 100], ['a', 2, 75]]);
+});
+
+test('hız, daha yakın tahmini geçemez', () => {
+  assert.deepEqual(brief(scoreQuestion(people('a', 'b'), sent(['a', 90], ['b', 99]), 100)),
+    [['b', 1, 100], ['a', 2, 75]]);
+});
+
+test('aynı anda gelen eşit tahminler sırayı paylaşır', () => {
+  const same = { value: 90, at: 5 };
+  assert.deepEqual(brief(scoreQuestion(people('a', 'b', 'c'), { a: same, b: same, c: { value: 0, at: 1 } }, 100)),
     [['a', 1, 100], ['b', 1, 100], ['c', 3, 55]]);
-  assert.deepEqual(brief(scoreQuestion(people('a', 'b'), { a: 1.1, b: 1.3 }, 1.2)),
-    [['a', 1, 100], ['b', 1, 100]]);
 });
 
 test('0 tahmini geçerli bir tahmindir', () => {
-  assert.equal(scoreQuestion(people('a'), { a: 0 }, 5)[0].points, 100);
+  assert.equal(scoreQuestion(people('a'), sent(['a', 0]), 5)[0].points, 100);
 });
 
 test('genel sıralama yalnızca açılmış soruları sayar', () => {
@@ -47,7 +63,7 @@ test('genel sıralama yalnızca açılmış soruları sayar', () => {
     status: 'question', currentIndex: 1, questionIds: [7, 9],
     questions: { q_7: { cevap: 10 }, q_9: { cevap: 10 } },
     players: people('a', 'b'),
-    guesses: { q_7: { a: 10, b: 11 }, q_9: { b: 10 } },
+    guesses: { q_7: sent(['a', 10], ['b', 11]), q_9: sent(['b', 10]) },
   };
   const totals = (r) => standings(r).map((s) => [s.name, s.total, s.rank]);
   assert.deepEqual(totals(room), [['a', 100, 1], ['b', 75, 2]]);
