@@ -1,0 +1,33 @@
+{
+  "rules": {
+    "rooms": {
+      "$room": {
+        ".read": true,
+        "status": { ".write": true, ".validate": "newData.isString() && newData.val().matches(/^(lobby|question|locked|revealed|finished)$/)" },
+        "gameId": { ".write": true },
+        "questionCount": { ".write": true, ".validate": "newData.isNumber()" },
+        "currentIndex": { ".write": true, ".validate": "newData.isNumber()" },
+        "playedCount": { ".write": true, ".validate": "newData.isNumber()" },
+        "questionIds": { ".write": true },
+        "questions": { ".write": true },
+        "players": {
+          ".write": "!newData.exists()",
+          "$player": {
+            ".write": true,
+            ".validate": "newData.child('name').isString() && newData.child('name').val().length > 0 && newData.child('name').val().length <= 20"
+          }
+        },
+        "guesses": {
+          ".write": "!newData.exists()",
+          "$question": {
+            "$player": {
+              ".write": "newData.exists() && root.child('rooms').child($room).child('status').val() == 'question' && root.child('rooms').child($room).child('players').child($player).exists() && $question == 'q_' + root.child('rooms').child($room).child('questionIds').child('' + root.child('rooms').child($room).child('currentIndex').val()).val()",
+              ".validate": "newData.isNumber()"
+            }
+          }
+        },
+        "$other": { ".validate": false }
+      }
+    }
+  }
+}
